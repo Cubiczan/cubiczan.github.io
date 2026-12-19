@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cubiczan LLC | Compliance Readiness Software for SMBs Facing Regulatory Deadlines</title>
+  <meta name="description" content="Cubiczan LLC builds regulatory compliance and after-hours missed-call desks for small and mid-size businesses. Rooted in mining, oil and gas, and industrial operations since 2018.">
+  <link rel="canonical" href="https://cubiczan.com/">
+  <link rel="me" href="https://cubiczan.com/">
+  <link rel="me" href="https://github.com/Cubiczan">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cubiczan">
+  <meta property="og:title" content="Cubiczan LLC | Compliance Readiness Software for SMBs">
+  <meta property="og:description" content="Got a violation or facing a regulatory deadline? Deploy the software remedy, then keep up with compliance using the tool.">
+  <meta property="og:url" content="https://cubiczan.github.io/">
+  <meta name="robots" content="index, follow">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Cubiczan",
+    "legalName": "Cubiczan LLC",
+    "url": "https://cubiczan.com",
+    "email": "sam@cubiczan.com",
+    "foundingDate": "2018",
+    "founder": { "@type": "Person", "name": "Sam (Shyam) Desigan" },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2764 Pleasant Road Suite A #906",
+      "addressLocality": "Fort Mill",
+      "addressRegion": "SC",
+      "postalCode": "29708",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://cubiczan.com",
+      "https://github.com/Cubiczan",
+      "https://cubiczan.github.io/",
+      "https://www.linkedin.com/company/cubiczan1",
+      "https://www.crunchbase.com/organization/cubiczan",
+      "https://dev.to/shyam_desigan_c6b74c32b3c",
+      "https://shyamdesigan.hashnode.dev",
+      "https://medium.com/@sam_21825",
+      "https://cubiczan.substack.com",
+      "https://www.producthunt.com/@shyam_desigan"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --ink: #0f1b2d;
+      --muted: #46556b;
+      --line: #dfe5ee;
+      --bg: #ffffff;
+      --soft: #f4f7fb;
+      --brand: #0b5cad;
+      --brand-dark: #083f78;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: var(--brand); }
+    a:hover { color: var(--brand-dark); }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header.site {
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    header.site .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px; padding-top: 16px; padding-bottom: 16px;
+    }
+    .logo { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.01em; color: var(--ink); text-decoration: none; }
+    nav a { margin-left: 16px; text-decoration: none; font-weight: 500; }
+    .hero { background: var(--soft); border-bottom: 1px solid var(--line); padding: 64px 0 56px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; color: var(--brand); font-weight: 700; margin: 0 0 12px; }
+    h1 { font-size: clamp(2rem, 4.5vw, 3rem); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
+    h2 { font-size: 1.6rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+    h3 { font-size: 1.1rem; margin: 0 0 6px; }
+    .lead { font-size: 1.15rem; color: var(--muted); max-width: 760px; margin: 0 0 28px; }
+    .btn {
+      display: inline-block; padding: 11px 20px; border-radius: 8px; font-weight: 600;
+      text-decoration: none; margin: 0 10px 10px 0;
+    }
+    .btn.primary { background: var(--brand); color: #fff; }
+    .btn.primary:hover { background: var(--brand-dark); color: #fff; }
+    .btn.secondary { border: 1px solid var(--brand); color: var(--brand); background: #fff; }
+    section { padding: 52px 0; border-bottom: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 20px; }
+    .card { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; }
+    .card p { margin: 0 0 10px; color: var(--muted); }
+    .card ul { margin: 0; padding-left: 18px; }
+    .card li { margin-bottom: 6px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 20px; counter-reset: step; }
+    .steps .card::before {
+      counter-increment: step; content: "0" counter(step);
+      display: block; font-weight: 800; color: var(--brand); margin-bottom: 6px;
+    }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 20px; }
+    .fact { background: var(--soft); border-radius: 10px; padding: 16px; }
+    .fact strong { display: block; font-size: 1.25rem; }
+    .fact span { color: var(--muted); font-size: 0.95rem; }
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: 0.92rem; }
+    footer p { margin: 6px 0; }
+    @media (max-width: 600px) {
+      nav a { margin-left: 10px; font-size: 0.95rem; }
+      .hero { padding: 44px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="logo" href="https://cubiczan.com/" rel="me">Cubiczan</a>
+      <nav aria-label="Main">
+        <a href="#desks">Desks</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#about">About</a>
+        <a href="https://cubiczan.com/our-story">Our Story</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Energy, mining, oil and gas, industrial operations, since 2018</p>
+        <h1>Got a violation or facing a regulatory deadline? Deploy the software remedy.</h1>
+        <p class="lead">Cubiczan LLC brings the rigor of mining, oil and gas, and industrial operations to small and mid-size businesses facing hard regulatory deadlines. Fix the violation or deadline with the software, then keep up with compliance ongoing using the tool itself. Off-the-shelf or custom-built.</p>
+        <a class="btn primary" href="https://cubiczan.com/" rel="me">Visit cubiczan.com</a>
+        <a class="btn secondary" href="https://cubiczan.com/compliance">See the Software Remedy</a>
+        <a class="btn secondary" href="https://cubiczan.com/book">Book a 15-Min Product Demo</a>
+      </div>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <p class="lead">Violation or deadline. Software remedy. Then keep up with the tool.</p>
+        <div class="steps">
+          <div class="card">
+            <h3>You have a violation or deadline</h3>
+            <p>A notice of violation, citation, inspection finding, or hard regulatory date. Tell us which one.</p>
+          </div>
+          <div class="card">
+            <h3>Deploy the software remedy</h3>
+            <p>A ready-to-run desk fixes the immediate filing, inventory, inspection, or report: data pulled, validated, and packaged for sign-off. Off-the-shelf or custom-built in your environment.</p>
+          </div>
+          <div class="card">
+            <h3>Keep up with compliance using the tool</h3>
+            <p>Your team runs the same software day to day: rule changes, recurring deadlines, evidence logs, and alerts, with every deadline and check in one place.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="desks">
+      <div class="wrap">
+        <h2>Two pillars</h2>
+        <p class="lead">Everything Cubiczan builds sits in one of two pillars: regulatory compliance and deadline readiness, and after-hours missed-call and booking desks.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Pillar 1: Regulatory Compliance and Deadline Readiness</h3>
+            <p>A fast automated fix for the filing, inventory, inspection, or report due now, then ongoing tracking so the next cycle is routine. Built for SMBs and manufacturers facing hard dates with real penalties.</p>
+            <ul>
+              <li><a href="https://cubiczan.com/compliance/fisp">FISP Desk</a>: NYC Local Law 11 / FISP</li>
+              <li><a href="https://cubiczan.com/compliance/tier2">Tier II Chemical Inventory Desk</a>: EPCRA Section 312</li>
+              <li><a href="https://cubiczan.com/compliance/epaecho">EPA ECHO Compliance Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/epr">Packaging EPR Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/ita">OSHA 300A e-Filing Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/bluesky">Form D Blue Sky Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/form5500">Form 5500 Benefits Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/bidclause">Bid Clause Desk</a></li>
+              <li><a href="https://cubiczan.com/compliance/adawebfix">ADA Title II WebFix Desk</a></li>
+            </ul>
+            <p style="margin-top:12px"><a href="https://cubiczan.com/compliance?pillar=compliance">Explore compliance and deadline desks</a></p>
+          </div>
+          <div class="card">
+            <h3>Pillar 2: After-Hours Missed-Call and Booking Desks</h3>
+            <p>Every after-hours call answered with disclosed AI and booked directly into the software you already use. You keep your phone system, with zero DIY setup and built-in quiet-hours and consent checks.</p>
+            <ul>
+              <li><a href="https://cubiczan.com/compliance/law">Law Lead</a></li>
+              <li><a href="https://cubiczan.com/compliance/medspa">Medspa Rebook</a></li>
+              <li>Dental, PT, Vet, and Groomer Rebook desks</li>
+              <li>Gym Retain, EstateSpeed, and LeaseTour</li>
+              <li>Euro Auto Rebook, PrivateDining, VenueBook, MoveQuote, and LockDispatch</li>
+            </ul>
+            <p style="margin-top:12px"><a href="https://cubiczan.com/compliance?pillar=missed-call">Explore missed-call and booking desks</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery">
+      <div class="wrap">
+        <h2>Two ways to deploy</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Off-the-shelf software product</h3>
+            <p>A ready-to-run hosted or standalone product deployed fast for your exact regulation or missed-call desk. Your team runs it day to day to keep up with compliance.</p>
+          </div>
+          <div class="card">
+            <h3>Custom-built in your own environment</h3>
+            <p>Software deployed inside your cloud account, network, or on-premises servers, tailored to the ERP, CRM, scheduling, EHS, and document systems you already run. Your data stays under your control.</p>
+          </div>
+        </div>
+        <p style="margin-top:18px"><a href="https://cubiczan.com/delivery">How the two ways to deploy work</a></p>
+      </div>
+    </section>
+
+    <section id="open-source">
+      <div class="wrap">
+        <h2>Open source from Cubiczan</h2>
+        <p class="lead">Public, OSI-licensed projects from the Cubiczan GitHub organization.</p>
+        <div class="grid">
+          <div class="card">
+            <h3><a href="https://github.com/Cubiczan/licencerecon">LicenceRecon</a></h3>
+            <p>AI FinOps clerk for MSPs, built for the AWS MSP AI Hackathon.</p>
+            <p>License: Apache-2.0</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://github.com/Cubiczan/licencedesk">LicenceDesk</a></h3>
+            <p>Agent-to-agent data-licensing market on Hedera with ENS agent identities (ETHGlobal Agentic Markets 2026).</p>
+            <p>License: MIT</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://github.com/Cubiczan/close-context">Close Context</a></h3>
+            <p>Month-end close room for Jira and Confluence with a Rovo agent (Atlassian Forge). Demo data only.</p>
+            <p>License: MIT</p>
+          </div>
+          <div class="card">
+            <h3><a href="https://github.com/Cubiczan/proof-of-assay">Proof of Assay</a></h3>
+            <p>Verifiable mining-payables audit with deterministic reconciliation and SHA-256 hash-chain receipts. Fixture and local mode, synthetic data.</p>
+            <p>License: MIT</p>
+          </div>
+        </div>
+        <p style="margin-top:18px"><a href="https://github.com/Cubiczan" rel="me">All Cubiczan repositories on GitHub</a></p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>Built where compliance failures shut down sites</h2>
+        <p class="lead">Since 2018, Cubiczan has worked inside mining, oil and gas, energy, and industrial operators, where a missed permit condition, a late disclosure, or a broken audit trail can stop production or halt trading. That discipline (documented controls, evidence for every filing, and deadlines treated as non-negotiable) is what we now package as software for small and mid-size businesses.</p>
+        <div class="facts">
+          <div class="fact"><strong>2018</strong><span>Founded to serve mining, energy, and industrial operators</span></div>
+          <div class="fact"><strong>15+ yrs</strong><span>CFO, controls, and reporting leadership in regulated sectors</span></div>
+          <div class="fact"><strong>15+</strong><span>Companies supported on ASX, TSX, and CSE exchange compliance</span></div>
+          <div class="fact"><strong>Multi-jurisdiction</strong><span>Regulatory, permitting, and disclosure work across the US, Canada, and Australia</span></div>
+        </div>
+        <p style="margin-top:18px"><a href="https://cubiczan.com/mining">Mining, oil and gas track record</a> &middot; <a href="https://cubiczan.com/our-story">Our story</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>Cubiczan LLC</strong>: regulatory compliance and after-hours missed-call desks for small and mid-size operators.</p>
+      <p>2764 Pleasant Road Suite A #906, Fort Mill, SC 29708 &middot; <a href="mailto:sam@cubiczan.com">sam@cubiczan.com</a> &middot; <a href="https://cubiczan.com/" rel="me">cubiczan.com</a></p>
+      <p><a href="https://cubiczan.com/security">Security</a> &middot; <a href="https://cubiczan.com/privacy">Privacy</a> &middot; <a href="https://cubiczan.com/terms">Terms</a> &middot; <a href="https://cubiczan.com/support">Support</a></p>
+      <p>&copy; 2026 Cubiczan LLC. Cubiczan software supports operational compliance workflows; it does not replace licensed professional review where a rule requires one.</p>
+    </div>
+  </footer>
+</body>
+</html>
