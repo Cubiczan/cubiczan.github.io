@@ -16,35 +16,295 @@
   <meta name="robots" content="index, follow">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Cubiczan",
-    "legalName": "Cubiczan LLC",
-    "url": "https://cubiczan.com",
-    "email": "sam@cubiczan.com",
-    "foundingDate": "2018",
-    "founder": { "@type": "Person", "name": "Sam (Shyam) Desigan" },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "2764 Pleasant Road Suite A #906",
-      "addressLocality": "Fort Mill",
-      "addressRegion": "SC",
-      "postalCode": "29708",
-      "addressCountry": "US"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://cubiczan.com/#org",
+      "name": "Cubiczan",
+      "legalName": "Cubiczan LLC",
+      "url": "https://cubiczan.com",
+      "logo": "https://cubiczan.com/logo.png",
+      "foundingDate": "2018",
+      "email": "sam@cubiczan.com",
+      "telephone": "+1-774-423-8436",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2764 Pleasant Road, Suite A #906",
+        "addressLocality": "Fort Mill",
+        "addressRegion": "SC",
+        "postalCode": "29708",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "Sam (Shyam) Desigan"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "sam@cubiczan.com",
+        "telephone": "+1-774-423-8436",
+        "areaServed": "US",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cubiczan1/",
+        "https://github.com/Cubiczan",
+        "https://cubiczan.github.io/",
+        "https://cubiczan.carrd.co/",
+        "https://www.crunchbase.com/organization/cubiczan",
+        "https://www.g2.com/sellers/cubiczan",
+        "https://www.capterra.com/p/10319135/Cubiczan/",
+        "https://whop.com/cubiczan",
+        "https://www.producthunt.com/@shyam_desigan",
+        "https://dev.to/shyam_desigan_c6b74c32b3c",
+        "https://shyamdesigan.hashnode.dev",
+        "https://medium.com/@sam_21825",
+        "https://cubiczan.substack.com",
+        "https://www.cbinsights.com/company/cubiczan",
+        "https://codeberg.org/cubiczan",
+        "https://x.com/SDesigan84042"
+      ]
     },
-    "sameAs": [
-      "https://cubiczan.com",
-      "https://github.com/Cubiczan",
-      "https://cubiczan.github.io/",
-      "https://www.linkedin.com/company/cubiczan1",
-      "https://www.crunchbase.com/organization/cubiczan",
-      "https://dev.to/shyam_desigan_c6b74c32b3c",
-      "https://shyamdesigan.hashnode.dev",
-      "https://medium.com/@sam_21825",
-      "https://cubiczan.substack.com",
-      "https://www.producthunt.com/@shyam_desigan"
-    ]
-  }
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://cubiczan.com/#service-business",
+      "name": "Cubiczan",
+      "url": "https://cubiczan.com",
+      "image": "https://cubiczan.com/logo.png",
+      "telephone": "+1-774-423-8436",
+      "email": "sam@cubiczan.com",
+      "parentOrganization": {
+        "@id": "https://cubiczan.com/#org"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2764 Pleasant Road, Suite A #906",
+        "addressLocality": "Fort Mill",
+        "addressRegion": "SC",
+        "postalCode": "29708",
+        "addressCountry": "US"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "description": "Compliance readiness software and after-hours missed-call desks for small and mid-size businesses, delivered remotely across the United States. The Fort Mill address is a mailing address.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Cubiczan services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Regulatory compliance readiness desks",
+              "description": "Software desks that help small and mid-size teams prepare for specific regulatory deadlines, organize evidence, and keep up with recurring filings.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "FISP Desk",
+              "description": "Intake and site-walk tracking for NYC Local Law 11 facade inspection (FISP) Cycle 10A deadlines.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tier II Chemical Inventory Desk",
+              "description": "EPCRA Section 312 Tier II threshold checks and submission preparation for facilities that store hazardous chemicals.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "OSHA 300A Filing-Prep Desk",
+              "description": "Applicability checks, validation, and CSV export preparation for OSHA Injury Tracking Application submissions.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ADA Title II WebFix Desk",
+              "description": "WCAG 2.1 AA readiness tracking for state and local government websites and apps under the DOJ Title II web rule.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Packaging EPR Desk",
+              "description": "Reporting data pack preparation for Oregon packaging extended producer responsibility (Circular Action Alliance).",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "After-hours missed-call and booking desks",
+              "description": "Disclosed AI answering for missed and after-hours calls that books appointments directly into the software a business already uses.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom-built desks in your environment",
+              "description": "Custom versions of Cubiczan desks built inside the customer's own environment, with a maintenance license.",
+              "provider": {
+                "@id": "https://cubiczan.com/#org"
+              }
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cubiczan1/",
+        "https://github.com/Cubiczan",
+        "https://cubiczan.github.io/",
+        "https://cubiczan.carrd.co/",
+        "https://www.crunchbase.com/organization/cubiczan",
+        "https://www.g2.com/sellers/cubiczan",
+        "https://www.capterra.com/p/10319135/Cubiczan/",
+        "https://whop.com/cubiczan",
+        "https://www.producthunt.com/@shyam_desigan",
+        "https://dev.to/shyam_desigan_c6b74c32b3c",
+        "https://shyamdesigan.hashnode.dev",
+        "https://medium.com/@sam_21825",
+        "https://cubiczan.substack.com",
+        "https://www.cbinsights.com/company/cubiczan",
+        "https://codeberg.org/cubiczan",
+        "https://x.com/SDesigan84042"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://cubiczan.com/#website",
+      "url": "https://cubiczan.com",
+      "name": "Cubiczan",
+      "publisher": {
+        "@id": "https://cubiczan.com/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cubiczan.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Cubiczan do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cubiczan LLC builds regulatory compliance readiness software and after-hours missed-call and booking desks for small and mid-size businesses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a Cubiczan desk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Cubiczan desk is a focused software workflow built for one specific regulatory deadline or after-hours intake problem. Each desk includes an interactive sandbox demo with sample data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which compliance deadlines do Cubiczan desks cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compliance desks cover deadlines such as NYC Local Law 11 FISP, EPCRA Tier II chemical inventory, OSHA 300A e-filing, packaging EPR reporting, Form 5500, EPA ECHO readiness, Form D blue sky notices, bid clause screening, UK CBAM readiness, and ADA Title II web accessibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Cubiczan file regulatory reports on our behalf?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Cubiczan software supports operational compliance workflows. It does not file on your behalf or replace licensed professional review where a rule requires one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do the after-hours missed-call desks work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Missed-call desks answer after-hours and missed calls with disclosed AI, capture the inquiry, and book appointments into the calendar or software the business already uses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which businesses use the missed-call desks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Desks are tailored for law firms, medspas, dental and physical therapy practices, veterinary clinics, groomers, gyms, real estate teams, auto repair shops, private dining, venues, movers, and locksmiths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a desk be deployed in our own environment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Each desk is available off the shelf, set up and hosted for you, or custom-built in your own environment with a maintenance license."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can we evaluate a desk before deploying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each desk has an interactive sandbox demo with sample data, and you can book a 15-minute demo with the Cubiczan team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is Cubiczan located?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cubiczan LLC is based in Fort Mill, South Carolina, and works with clients remotely across the United States, with a track record in Canada and Australia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I contact Cubiczan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email sam@cubiczan.com, call +1 (774) 423-8436, or request a demo at cubiczan.com/book."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
   <style>
     :root {
@@ -259,10 +519,36 @@
     </section>
   </main>
 
+  <section id="faq">
+    <div class="wrap">
+      <h2>Frequently asked questions</h2>
+      <h3>What does Cubiczan do?</h3>
+      <p>Cubiczan LLC builds regulatory compliance readiness software and after-hours missed-call and booking desks for small and mid-size businesses.</p>
+      <h3>What is a Cubiczan desk?</h3>
+      <p>A Cubiczan desk is a focused software workflow built for one specific regulatory deadline or after-hours intake problem. Each desk includes an interactive sandbox demo with sample data.</p>
+      <h3>Which compliance deadlines do Cubiczan desks cover?</h3>
+      <p>Compliance desks cover deadlines such as NYC Local Law 11 FISP, EPCRA Tier II chemical inventory, OSHA 300A e-filing, packaging EPR reporting, Form 5500, EPA ECHO readiness, Form D blue sky notices, bid clause screening, UK CBAM readiness, and ADA Title II web accessibility.</p>
+      <h3>Does Cubiczan file regulatory reports on our behalf?</h3>
+      <p>No. Cubiczan software supports operational compliance workflows. It does not file on your behalf or replace licensed professional review where a rule requires one.</p>
+      <h3>How do the after-hours missed-call desks work?</h3>
+      <p>Missed-call desks answer after-hours and missed calls with disclosed AI, capture the inquiry, and book appointments into the calendar or software the business already uses.</p>
+      <h3>Which businesses use the missed-call desks?</h3>
+      <p>Desks are tailored for law firms, medspas, dental and physical therapy practices, veterinary clinics, groomers, gyms, real estate teams, auto repair shops, private dining, venues, movers, and locksmiths.</p>
+      <h3>Can a desk be deployed in our own environment?</h3>
+      <p>Yes. Each desk is available off the shelf, set up and hosted for you, or custom-built in your own environment with a maintenance license.</p>
+      <h3>How can we evaluate a desk before deploying?</h3>
+      <p>Each desk has an interactive sandbox demo with sample data, and you can book a 15-minute demo with the Cubiczan team.</p>
+      <h3>Where is Cubiczan located?</h3>
+      <p>Cubiczan LLC is based in Fort Mill, South Carolina, and works with clients remotely across the United States, with a track record in Canada and Australia.</p>
+      <h3>How do I contact Cubiczan?</h3>
+      <p>Email sam@cubiczan.com, call +1 (774) 423-8436, or request a demo at cubiczan.com/book.</p>
+    </div>
+  </section>
+
   <footer>
     <div class="wrap">
       <p><strong>Cubiczan LLC</strong>: regulatory compliance and after-hours missed-call desks for small and mid-size operators.</p>
-      <p>2764 Pleasant Road Suite A #906, Fort Mill, SC 29708 &middot; <a href="mailto:sam@cubiczan.com">sam@cubiczan.com</a> &middot; <a href="https://cubiczan.com/" rel="me">cubiczan.com</a></p>
+      <p>2764 Pleasant Road, Suite A #906, Fort Mill, SC 29708, USA &middot; <a href="tel:+17744238436">+1 (774) 423-8436</a> &middot; <a href="mailto:sam@cubiczan.com">sam@cubiczan.com</a> &middot; <a href="https://cubiczan.com/" rel="me">cubiczan.com</a></p>
       <p><a href="https://cubiczan.com/security">Security</a> &middot; <a href="https://cubiczan.com/privacy">Privacy</a> &middot; <a href="https://cubiczan.com/terms">Terms</a> &middot; <a href="https://cubiczan.com/support">Support</a></p>
       <p>&copy; 2026 Cubiczan LLC. Cubiczan software supports operational compliance workflows; it does not replace licensed professional review where a rule requires one.</p>
     </div>
